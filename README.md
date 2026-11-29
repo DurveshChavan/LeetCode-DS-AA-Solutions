@@ -52,6 +52,7 @@ Happy Coding! 🚀🔥
 | [35. Search Insert Position](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Binary-Search/35.%20Search%20Insert%20Position) |
 | [88. Merge Sorted Array](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/88.%20Merge%20Sorted%20Array) |
 | [167. Two Sum II - Input Array Is Sorted](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/167.%20Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted) |
+| [217. Contains Duplicate](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Array/217.%20Contains%20Duplicate) |
 | [283. Move Zeroes](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/283.%20Move%20Zeroes) |
 | [611. Valid Triangle Number](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Binary-Search/611.%20Valid%20Triangle%20Number) |
 | [704. Binary Search](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Binary-Search/704.%20Binary%20Search) |
@@ -108,6 +109,7 @@ Happy Coding! 🚀🔥
 | ------- |
 | [15. 3Sum](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/15.%203Sum) |
 | [88. Merge Sorted Array](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/88.%20Merge%20Sorted%20Array) |
+| [217. Contains Duplicate](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Array/217.%20Contains%20Duplicate) |
 | [611. Valid Triangle Number](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Binary-Search/611.%20Valid%20Triangle%20Number) |
 ## Greedy
 |  |
@@ -123,4 +125,8 @@ Happy Coding! 🚀🔥
 |  |
 | ------- |
 | [1342. Number of Steps to Reduce a Number to Zero](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Math/1342.%20Number%20of%20Steps%20to%20Reduce%20a%20Number%20to%20Zero) |
+## Hash Table
+|  |
+| ------- |
+| [217. Contains Duplicate](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Array/217.%20Contains%20Duplicate) |
 <!---LeetCode Topics End-->
