@@ -104,12 +104,14 @@ Happy Coding! 🚀🔥
 |  |
 | ------- |
 | [125. Valid Palindrome](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/125.%20Valid%20Palindrome) |
+| [242. Valid Anagram](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Hash-Table/242.%20Valid%20Anagram) |
 ## Sorting
 |  |
 | ------- |
 | [15. 3Sum](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/15.%203Sum) |
 | [88. Merge Sorted Array](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/88.%20Merge%20Sorted%20Array) |
 | [217. Contains Duplicate](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Array/217.%20Contains%20Duplicate) |
+| [242. Valid Anagram](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Hash-Table/242.%20Valid%20Anagram) |
 | [611. Valid Triangle Number](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Binary-Search/611.%20Valid%20Triangle%20Number) |
 ## Greedy
 |  |
@@ -129,4 +131,5 @@ Happy Coding! 🚀🔥
 |  |
 | ------- |
 | [217. Contains Duplicate](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Array/217.%20Contains%20Duplicate) |
+| [242. Valid Anagram](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Hash-Table/242.%20Valid%20Anagram) |
 <!---LeetCode Topics End-->
