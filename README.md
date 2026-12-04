@@ -102,12 +102,14 @@ Happy Coding! 🚀🔥
 | [167. Two Sum II - Input Array Is Sorted](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/167.%20Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted) |
 | [283. Move Zeroes](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/283.%20Move%20Zeroes) |
 | [611. Valid Triangle Number](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Binary-Search/611.%20Valid%20Triangle%20Number) |
+| [3884. First Matching Character From Both Ends](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/3884.%20First%20Matching%20Character%20From%20Both%20Ends) |
 ## String
 |  |
 | ------- |
 | [125. Valid Palindrome](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/125.%20Valid%20Palindrome) |
 | [168. Excel Sheet Column Title](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Math/168.%20Excel%20Sheet%20Column%20Title) |
 | [242. Valid Anagram](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Hash-Table/242.%20Valid%20Anagram) |
+| [3884. First Matching Character From Both Ends](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/3884.%20First%20Matching%20Character%20From%20Both%20Ends) |
 ## Sorting
 |  |
 | ------- |
