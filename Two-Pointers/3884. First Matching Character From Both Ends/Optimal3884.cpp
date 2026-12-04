@@ -1,13 +1,18 @@
 class Solution {
 public:
     int firstMatchingIndex(string s) {
-        //Brute
-        for (int i=0; i<s.size(); i++)
+        // optimal
+        int l {0};
+        int r =s.size()-1;
+
+        while(l<=r)
         {
-            if (s[i] == s[s.size()-i-1])
+            if (s[l] == s[r])
             {
-                return i;
+                return l;
             }
+            l++;
+            r--;
         }
         return -1;
     }
