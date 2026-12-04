@@ -52,6 +52,7 @@ Happy Coding! 🚀🔥
 | [35. Search Insert Position](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Binary-Search/35.%20Search%20Insert%20Position) |
 | [66. Plus One](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Array/66.%20Plus%20One) |
 | [88. Merge Sorted Array](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/88.%20Merge%20Sorted%20Array) |
+| [136. Single Number](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Array/136.%20Single%20Number) |
 | [167. Two Sum II - Input Array Is Sorted](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/167.%20Two%20Sum%20II%20-%20Input%20Array%20Is%20Sorted) |
 | [217. Contains Duplicate](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Array/217.%20Contains%20Duplicate) |
 | [283. Move Zeroes](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/283.%20Move%20Zeroes) |
@@ -130,6 +131,7 @@ Happy Coding! 🚀🔥
 ## Bit Manipulation
 |  |
 | ------- |
+| [136. Single Number](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Array/136.%20Single%20Number) |
 | [1342. Number of Steps to Reduce a Number to Zero](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Math/1342.%20Number%20of%20Steps%20to%20Reduce%20a%20Number%20to%20Zero) |
 ## Hash Table
 |  |
