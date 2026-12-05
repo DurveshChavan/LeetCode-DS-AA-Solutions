@@ -77,6 +77,7 @@ Happy Coding! 🚀🔥
 |  |
 | ------- |
 | [114. Flatten Binary Tree to Linked List](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Trees/114.%20Flatten%20Binary%20Tree%20to%20Linked%20List) |
+| [3561. Resulting String After Adjacent Removals](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/String/3561.%20Resulting%20String%20After%20Adjacent%20Removals) |
 ## Tree
 |  |
 | ------- |
@@ -109,6 +110,7 @@ Happy Coding! 🚀🔥
 | [125. Valid Palindrome](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/125.%20Valid%20Palindrome) |
 | [168. Excel Sheet Column Title](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Math/168.%20Excel%20Sheet%20Column%20Title) |
 | [242. Valid Anagram](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Hash-Table/242.%20Valid%20Anagram) |
+| [3561. Resulting String After Adjacent Removals](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/String/3561.%20Resulting%20String%20After%20Adjacent%20Removals) |
 | [3884. First Matching Character From Both Ends](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Two-Pointers/3884.%20First%20Matching%20Character%20From%20Both%20Ends) |
 ## Sorting
 |  |
@@ -140,4 +142,8 @@ Happy Coding! 🚀🔥
 | ------- |
 | [217. Contains Duplicate](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Array/217.%20Contains%20Duplicate) |
 | [242. Valid Anagram](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/Hash-Table/242.%20Valid%20Anagram) |
+## Simulation
+|  |
+| ------- |
+| [3561. Resulting String After Adjacent Removals](https://github.com/DurveshChavan/LeetCode-DS-AA-Solutions/tree/main/String/3561.%20Resulting%20String%20After%20Adjacent%20Removals) |
 <!---LeetCode Topics End-->
