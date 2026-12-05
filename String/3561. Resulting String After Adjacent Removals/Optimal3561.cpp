@@ -1,30 +1,15 @@
 class Solution {
 public:
     string resultingString(string s) {
-    
-    string temp_stack;
-
-    for (char c : s)
-    {
-        int d;
-        if (temp_stack.empty())
-        {
-            d = 0;
+        // approach: optimal
+        
+        int k = 0;
+        for (char c : s) {
+            int d = k ? abs(s[k - 1] - c) : 0;
+            if (d == 1 || d == 25) --k;
+            else s[k++] = c;
         }
-        else
-        {
-            d = abs(temp_stack.back() - c);
-        }
-
-        if (d == 1 || d == 25)
-        {
-            temp_stack.pop_back();
-        }
-        else
-        {
-            temp_stack.push_back(c);
-        }
-    }
-    return temp_stack;
+        s.resize(k);
+        return s;
     }
 };
